@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Air-bnb</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans min-h-screen flex flex-col">
+    <!-- Navigation Header -->
+    <%- include ('partials/navber') %>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center py-12 px-4">
+        <div class="max-w-md w-full text-center">
+            <!-- Illustration -->
+            <div class="floating mb-8">
+                <svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" class="mx-auto">
+                    <path fill="#FECACA" d="M150,50 Q220,0 290,50 L290,150 Q220,200 150,150 Q80,200 10,150 L10,50 Q80,0 150,50 Z"/>
+                    <circle cx="80" cy="70" r="15" fill="#F43F5E" opacity="0.2"/>
+                    <circle cx="220" cy="70" r="15" fill="#F43F5E" opacity="0.2"/>
+                    <path fill="#F43F5E" d="M120,100 Q150,120 180,100" stroke="#F43F5E" stroke-width="5" stroke-linecap="round"/>
+                    <text x="150" y="140" font-family="Inter" font-size="24" font-weight="bold" text-anchor="middle" fill="#F43F5E">404</text>
+                </svg>
+            </div>
+
+            <h1 class="text-3xl font-bold text-gray-800 mb-3">Oops! Page Not Found</h1>
+            <p class="text-gray-600 mb-6">The page you're looking for doesn't exist or has been moved.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="/" class="bg-rose-500 hover:bg-rose-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300 shadow-md hover:shadow-lg">
+                    Return Home
+                </a>
+                <a href="/contact" class="border border-gray-300 hover:border-rose-300 text-gray-700 hover:text-rose-500 font-medium py-3 px-6 rounded-lg transition duration-300">
+                    Contact Support
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">© 2023 Air-bnb, Inc. All rights reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
